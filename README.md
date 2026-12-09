@@ -3,7 +3,7 @@
 
 Find out which celebrity you look like!
 
-Live site: https://YOURNAME.github.io/celebrity-lookalike/
+Live site: https://master-harsh07.github.io/celebrity-lookalike/
 
 ## How it works
 The site uses face-api.js to turn faces into numbers
