@@ -22,4 +22,4 @@ uploaded or stored anywhere.
 See CREDITS.txt
 
 ## What I learned
-(Write 2 or 3 sentences here about what you learned!)
+I learned how to build a website with HTML, CSS and JavaScript, and how to host it for free using GitHub Pages. I also learned how face recognition works by turning faces into numbers and comparing them. The hardest part was fixing file names and the celebs.json list so every photo loaded.
